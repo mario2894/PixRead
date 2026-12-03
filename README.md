@@ -8,8 +8,6 @@ Get **PixRead.exe** from the [latest release](https://github.com/mario2894/PixRe
 
 Because the exe isn't code-signed, Windows SmartScreen may warn you the first time. Click **More info**, then **Run anyway**.
 
-<img src="docs/demo.gif" alt="PixRead demo: drag a box over a number and it appears in a popup, copied to the clipboard" width="480">
-
 ## Features
 
 - **One hotkey to capture.** The default is `Ctrl + Alt + Shift + O`, a combination popular apps don't use. You can change it in Settings.
@@ -28,6 +26,8 @@ Because the exe isn't code-signed, Windows SmartScreen may warn you the first ti
 3. Drag a box over the text or numbers you want to read.
 4. The text appears in a popup next to the box and is already on your clipboard.
 5. Drag another box to read something else. Press **Esc**, right-click, or close the popup to finish.
+
+<img src="docs/demo.gif" alt="PixRead demo: drag a box over a number and it appears in a popup, copied to the clipboard" width="480">
 
 Right-click the tray icon for **Capture text**, **Settings…** and **Exit**.
 
