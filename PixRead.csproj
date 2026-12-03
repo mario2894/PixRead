@@ -12,6 +12,8 @@
     <AssemblyName>PixRead</AssemblyName>
     <RootNamespace>PixRead</RootNamespace>
     <Version>1.0.0</Version>
+    <!-- SourceLink can't read SHA-256 git repositories yet, which breaks the build. -->
+    <EnableSourceLink>false</EnableSourceLink>
   </PropertyGroup>
 
 </Project>
