@@ -2,6 +2,12 @@
 
 Lightweight Windows tray app for screen OCR. Press a hotkey, the screen freezes, drag a box, and the text appears in a popup next to it, copied to your clipboard. Uses the built-in Windows OCR, runs fully offline.
 
+## Download
+
+Get **PixRead.exe** from the [latest release](https://github.com/mario2894/PixRead/releases/latest). It's a single file with everything built in, so there's nothing to install. Just run it.
+
+Because the exe isn't code-signed, Windows SmartScreen may warn you the first time. Click **More info**, then **Run anyway**.
+
 ## Features
 
 - **One hotkey to capture.** The default is `Ctrl + Alt + Shift + O`, a combination popular apps don't use. You can change it in Settings.
